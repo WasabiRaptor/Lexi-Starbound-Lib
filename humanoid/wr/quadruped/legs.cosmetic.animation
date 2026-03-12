@@ -9,26 +9,37 @@
 
 	"animatedParts" : {
 		"parts" : {
-			"hindlegBackCosmetic<slot>": {
+			"hindlegBackCosmetic": {
 				"properties": {
 					"centered": true,
 					"zLevel": 4.00,
 					"transformationGroups": [],
-					"anchorPart": "hindlegBack",
-					"processingDirectives" : "<cosmetic<slot>Directives>"
+					"anchorPart": "hindlegBack"
 				},
 				"partStates": {
 					"body": {
-						"idle": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<personalityIdle>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<personalityIdle>" } },
-						"duck": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<body_state>.<body_frame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<body_state>.<body_frame>" } },
-						"sit" : { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<body_state>.<body_frame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<body_state>.<body_frame>" } },
+						"idle": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<personalityIdle><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<personalityIdle>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
+						"duck": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<body_state>.<body_frame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<body_state>.<body_frame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
+						"sit" : { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<body_state>.<body_frame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<body_state>.<body_frame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
 						"lay" : "sit",
 						"walk" : "duck",
-						"run" : { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:run.<body_frame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:run.<body_frame>" } },
+						"run" : { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:run.<body_frame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:run.<body_frame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
 						"runbackwards" : "run",
 						"jump" : "duck",
 						"fall" : "duck",
@@ -36,149 +47,316 @@
 						"swimIdle" : "duck"
 					},
 					"bodyDance" : {
-						"dance": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"dance": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"idle.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.5": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"idle.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"walk.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.5": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.6": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.7": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.8": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"walk.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.8": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"run.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.5": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.6": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.7": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.8": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"run.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.8": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"hidden.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"hidden.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"jump.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"jump.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"jump.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"jump.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"jump.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"jump.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"jump.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"jump.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"fall.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"fall.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"fall.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"fall.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"fall.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"fall.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"fall.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"fall.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"swimIdle.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swimIdle.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"swimIdle.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swimIdle.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"swim.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.5": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.6": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.7": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"swim.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"sit.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"lay.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"sit.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"lay.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"idleMelee": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"duckMelee": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"idleMelee": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"duckMelee": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
 						// doubt they'll see use but you never know
-						"climb.1": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.2": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.3": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.4": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.5": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.6": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.7": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.8": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } }
+						"climb.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.8": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } }
 					},
 					"portraitMode" : {
-						"head": { "properties": { "image": "<hindlegBackCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask>",
-							"flippedImage": "<hindlegBackFlippedCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask>" } },
+						"head": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegBackCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegBackFlippedCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
 						"bust" : "head"
 					}
 				}
 			},
-			"hindlegFrontCosmetic<slot>": {
+			"hindlegFrontCosmetic": {
 				"properties": {
 					"centered": true,
 					"zLevel": 26.00,
 					"transformationGroups": [],
-					"anchorPart": "hindlegFront",
-					"processingDirectives" : "<cosmetic<slot>Directives>"
+					"anchorPart": "hindlegFront"
 				},
 				"partStates": {
 					"body": {
-						"idle": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<personalityIdle>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<personalityIdle>" } },
-						"duck": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<body_state>.<body_frame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<body_state>.<body_frame>" } },
+						"idle": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<personalityIdle><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<personalityIdle>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
+						"duck": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<body_state>.<body_frame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<body_state>.<body_frame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
 						"sit" : "duck",
 						"lay" : "duck",
 						"walk" : "duck",
-						"run" : { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:run.<body_frame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:run.<body_frame>" } },
+						"run" : { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:run.<body_frame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:run.<body_frame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
 						"runbackwards" : "run",
 						"jump" : "duck",
 						"fall" : "duck",
@@ -186,126 +364,285 @@
 						"swimIdle" : "duck"
 					},
 					"bodyDance" : {
-						"dance": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"dance": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"idle.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"idle.5": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"idle.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"idle.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"walk.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.5": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.6": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.7": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"walk.8": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"walk.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"walk.8": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"run.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.5": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.6": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.7": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"run.8": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"run.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"run.8": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"hidden.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"hidden.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"jump.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"jump.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"jump.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"jump.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"jump.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"jump.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"jump.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"jump.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"fall.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"fall.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"fall.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"fall.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"fall.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"fall.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"fall.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"fall.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"swimIdle.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swimIdle.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"swimIdle.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swimIdle.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"swim.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.5": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.6": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"swim.7": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"swim.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"swim.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"sit.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"lay.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"sit.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"lay.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
-						"idleMelee": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"duckMelee": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
+						"idleMelee": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"duckMelee": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
 
 						// doubt they'll see use but you never know
-						"climb.1": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.2": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.3": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.4": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.5": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.6": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.7": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } },
-						"climb.8": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>", "transformationGroups": [] } }
+						"climb.1": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.2": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.3": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.4": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.5": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.6": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.7": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } },
+						"climb.8": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<bodyDanceFrame><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<bodyDanceFrame>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}}, "transformationGroups": [] } }
 					},
 					"portraitMode" : {
-						"head": { "properties": { "image": "<hindlegFrontCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask>",
-							"flippedImage": "<hindlegFrontFlippedCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask>" } },
+						"head": { "properties": { "imageParts":{"<slot>":{
+							"image":"<hindlegFrontCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask><cosmetic<slot>Directives>",
+							"flippedImage":"<hindlegFrontFlippedCosmetic<slot>Frameset>:<personalityIdle><bodyPortraitMask>cosmetic<slot>Directives>",
+							"zLevelSlot":0.0
+						}} } },
 						"bust" : "head"
 					}
 				}
