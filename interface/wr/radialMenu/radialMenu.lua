@@ -145,8 +145,8 @@ function update( dt )
 		local iconPos = radialPoint(segmentSize * (i - 1) + 180, ri);
 		if options[i].icon then
 			if type(options[i].icon) == "table" then
-				-- local bounds = drawable.boundBoxAll(options[i].icon, true) or {0,0,0,0}
-				local center = {0,0}-- rect.center(bounds)
+				local bounds = root.jsonDrawablesBoundBox(options[i].icon, true) or {0,0,0,0}
+				local center = rect.center(bounds)
 				canvas:drawJsonDrawables(options[i].icon, vec2.sub(iconPos, center))
 				if iconPos[2] < 100 then
 					textOffset = bounds[2] - center[2] - 3
