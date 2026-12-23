@@ -22,10 +22,10 @@
 	},
 
 	"humanoidAnimationTags" : {
-		"forelegBackCosmetic<slot>Frameset" : "/items/wr/armors/pokemon/socks/striped_a/legs/forelegBack.png",
-		"forelegBackFlippedCosmetic<slot>Frameset" : "/items/wr/armors/pokemon/socks/striped_b/legs/forelegBack.png",
-		"forelegFrontCosmetic<slot>Frameset" : "/items/wr/armors/pokemon/socks/striped_b/legs/forelegFront.png",
-		"forelegFrontFlippedCosmetic<slot>Frameset" : "/items/wr/armors/pokemon/socks/striped_a/legs/forelegFront.png"
+		"forelegBackCosmetic<slot>Frameset" : "/items/wr/armors/socks/striped_a/legs/forelegBack.png",
+		"forelegBackFlippedCosmetic<slot>Frameset" : "/items/wr/armors/socks/striped_b/legs/forelegBack.png",
+		"forelegFrontCosmetic<slot>Frameset" : "/items/wr/armors/socks/striped_b/legs/forelegFront.png",
+		"forelegFrontFlippedCosmetic<slot>Frameset" : "/items/wr/armors/socks/striped_a/legs/forelegFront.png"
 	},
 
 	"colorOptions" : [
